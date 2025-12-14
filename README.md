@@ -1,16 +1,46 @@
-# React + Vite
+📌 Blog React App
+Description
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a simple Blog Application built with React.
+It was created as a learning task to practice converting a static HTML + CSS project into React components using JSX.
+The application displays a blog page with:
+Header with navigation menu
+Blog cards displayed in a responsive grid
+Footer section
 
-Currently, two official plugins are available:
+Technologies Used
+React (Vite)
+JavaScript (ES6)
+JSX
+CSS (Responsive Design)
+ Project Structure
+src/
+ ├── App.jsx          // Main component
+ ├── Header.jsx       // Header and navigation
+ ├── BlogGrid.jsx     // Blog cards container
+ ├── BlogCard.jsx     // Single blog card
+ ├── Footer.jsx       // Footer component
+ ├── master.css       // Global styles
+ └── main.jsx
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Features
+Component-based structure
+Reusable BlogCard component
+Responsive layout (mobile, tablet, desktop)
+Clean and simple UI
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Install dependencies:
+npm install
 
-## Expanding the ESLint configuration
+Run the project:
+npm run dev
+Open in browser:
+http://localhost:5173
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Learning Objectives
+Understand JSX syntax differences from HTML
+Learn how to split UI into reusable React components
+Practice passing data using props
+Learn basic project structure in React
+
